@@ -4,18 +4,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Victoria Sirito — marketing, content creation, and visual storytelling portfolio." />
+  <meta name="description" content="Victoria Sirito — marketing strategy, advertising campaigns, and business consulting case studies." />
   <title>Case Studies | Victoria Sirito</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
+
+<style>
+
+.study-intro {
+  max-width: 720px;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 20px 0 45px;
+}
+
+.study-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin: 35px 0 60px;
+}
+
+.study-card {
+  display: flex;
+  flex-direction: column;
+  background: #F7F2E9;
+  border: 1px solid #E6D9C8;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #262321;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.study-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(38,35,33,.12);
+}
+
+.study-cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  display: block;
+  background: #E6D9C8;
+}
+
+.study-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 30px;
+}
+
+.study-category {
+  color: #B67B5A;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.study-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.2;
+  margin: 18px 0 6px;
+}
+
+.study-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 23px;
+  color: #B67B5A;
+  margin-bottom: 18px;
+}
+
+.study-description {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.study-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.study-tags span {
+  font-size: 11px;
+  background: #EDE4D7;
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.study-bottom {
+  border-top: 1px solid #E6D9C8;
+  padding-top: 20px;
+  margin-top: auto;
+}
+
+.study-organization {
+  font-size: 13px;
+  color: #786C62;
+  margin-bottom: 14px;
+}
+
+.study-link {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+@media(max-width: 750px) {
+  .study-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .study-content {
+    padding: 24px;
+  }
+}
+
+</style>
 </head>
+
 <body>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
+
     <a class="wordmark" href="index.html" aria-label="Victoria Sirito home">
       VS<span class="dot">.</span>
     </a>
@@ -29,20 +153,142 @@
       <a href="index.html">Home</a>
       <a href="social-media.html">Social Media</a>
       <a href="photography.html">Photography</a>
-      <a href="case-studies.html">Case Studies</a>
+      <a href="case-studies.html" aria-current="page">Case Studies</a>
       <a href="about.html">About</a>
       <a href="resume.html">Résumé</a>
-      <a class="nav-pill" href="contact.html" aria-label="Contact — Let's connect">Let's connect ↗</a>
+      <a class="nav-pill" href="contact.html">Let's connect ↗</a>
     </nav>
+
   </header>
 
   <main id="main">
-<section class="section-pad case-studies-section"><span class="eyebrow">MARKETING CAMPAIGNS</span><h2>Ideas into <em>impact.</em></h2></section>
-</main>
-<footer class="site-footer">
+
+    <section class="section-pad case-studies-section">
+
+      <span class="eyebrow">MARKETING CAMPAIGNS & STRATEGY</span>
+
+      <h2>Ideas into <em>impact.</em></h2>
+
+      <p class="study-intro">
+        Exploring the intersection of consumer insights,
+        creative storytelling, and business strategy through
+        collaborative academic and extracurricular projects
+        addressing real-world brand challenges.
+      </p>
+
+      <div class="study-grid">
+
+        <!-- SHAKE SHACK -->
+
+        <a class="study-card" href="shake-shack.html">
+
+          <img class="study-cover"
+               src="shake-shack-cover.jpg"
+               alt="Art, for Art's Shake campaign presentation cover">
+
+          <div class="study-content">
+
+            <span class="study-category">
+              01 / Extracurricular Project
+            </span>
+
+            <h3>Shake Shack</h3>
+
+            <div class="study-subtitle">
+              Art, for Art’s Shake.
+            </div>
+
+            <p class="study-description">
+              An integrated advertising campaign proposal
+              designed to reconnect Shake Shack with younger
+              New Yorkers by celebrating local artists,
+              creative culture, and shared experiences.
+            </p>
+
+            <div class="study-tags">
+              <span>Consumer Insights</span>
+              <span>Brand Strategy</span>
+              <span>Advertising</span>
+              <span>Experiential Marketing</span>
+            </div>
+
+            <div class="study-bottom">
+
+              <div class="study-organization">
+                Fordham Marketing Association · MAV Media Agency
+              </div>
+
+              <span class="study-link">
+                Explore case study ↗
+              </span>
+
+            </div>
+
+          </div>
+
+        </a>
+
+        <!-- COMCAST -->
+
+        <a class="study-card" href="comcast.html">
+
+          <img class="study-cover"
+               src="comcast-cover.jpg"
+               alt="Comcast Magnolia Bundle consulting presentation cover">
+
+          <div class="study-content">
+
+            <span class="study-category">
+              02 / Academic Consulting Project
+            </span>
+
+            <h3>Comcast</h3>
+
+            <div class="study-subtitle">
+              The Magnolia Bundle.
+            </div>
+
+            <p class="study-description">
+              A semester-long consulting project proposing
+              a new bundle of streaming, internet, and loyalty
+              offerings to help Comcast connect with the
+              next generation of consumers.
+            </p>
+
+            <div class="study-tags">
+              <span>Business Consulting</span>
+              <span>Marketing Strategy</span>
+              <span>Audience Targeting</span>
+              <span>Digital Marketing</span>
+            </div>
+
+            <div class="study-bottom">
+
+              <div class="study-organization">
+                Fordham University Consulting Cup · Ascend Syndicate
+              </div>
+
+              <span class="study-link">
+                Explore case study ↗
+              </span>
+
+            </div>
+
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
     <span>© <span id="year">2026</span> Victoria Sirito</span>
     <span>Made with intention ✳</span>
     <a href="index.html">Back to home ↑</a>
   </footer>
+
 </body>
 </html>
