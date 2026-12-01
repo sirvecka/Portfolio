@@ -12,12 +12,73 @@
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 <style>
-.home-intro{display:grid;grid-template-columns:minmax(0, 340px) minmax(0, 1fr);gap:clamp(24px,5vw,80px);align-items:center;max-width:1050px;margin:36px 0 20px;}
-.home-intro .about-photo{width:100%;max-width:340px;box-sizing:border-box;margin:0 auto;}
-.home-intro img{display:block;width:100%;height:auto;}
-.home-bio p{font-size:clamp(17px,2vw,23px);line-height:1.65;max-width:600px;}
-.home-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:24px;}
-@media(max-width:700px){.home-intro{grid-template-columns:1fr;}.home-intro .about-photo{max-width:260px;}.home-actions{justify-content:flex-start;}}
+
+.hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 30%);
+  align-items: center;
+  gap: clamp(24px, 5vw, 70px);
+  max-width: 1200px;
+}
+
+.hero-title h1 {
+  font-size: clamp(60px, 10vw, 145px);
+  line-height: 0.98;
+  margin-top: 35px;
+  margin-bottom: 0;
+}
+
+.hero-photo {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-description {
+  max-width: 780px;
+  margin: 50px 0 30px 7%;
+}
+
+.hero-description p {
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.65;
+  max-width: 780px;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 700px) {
+  .hero-top {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title h1 {
+    font-size: clamp(52px, 12vw, 85px);
+  }
+
+  .hero-photo {
+    max-width: 240px;
+    margin: 20px auto;
+  }
+
+  .hero-description {
+    margin: 25px 0;
+  }
+}
+
 </style></head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -46,25 +107,45 @@
   <main id="main">
 
     <!-- HERO -->
-    <section class="hero" id="top">
+
+<!-- HERO -->
+<section class="hero" id="top">
+
+  <div class="hero-top">
+
+    <div class="hero-title">
       <div class="hero-kicker">
         <span class="asterisk">✳</span>
         MARKETING · CONTENT · STORYTELLING
       </div>
 
       <h1>Hello, <em>I'm Victoria.</em></h1>
+    </div>
 
-      <div class="home-intro">
-        <div class="about-photo"><img src="headshot.png" alt="Victoria Sirito professional headshot"></div>
-        <div class="home-bio">
-          <p>I'm a marketing student at Fordham University's Gabelli School of Business, passionate about combining creative storytelling, visual design and marketing strategy to build meaningful connections between brands and their audiences.</p>
-          <div class="resume-buttons home-actions">
-            <a class="resume-btn primary" href="contact.html">Contact me ↗</a>
-            <a class="resume-btn secondary" href="about.html">Learn more →</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <div class="about-photo hero-photo">
+      <img src="headshot.png"
+           alt="Victoria Sirito professional headshot">
+    </div>
+
+  </div>
+
+  <div class="hero-description">
+
+    <p>I'm a marketing student at Fordham University's Gabelli School of Business, passionate about combining creative storytelling, visual design and marketing strategy to build meaningful connections between brands and their audiences.</p>
+
+    <div class="resume-buttons home-actions">
+      <a class="resume-btn primary" href="contact.html">
+        Contact me ↗
+      </a>
+
+      <a class="resume-btn secondary" href="about.html">
+        Learn more →
+      </a>
+    </div>
+
+  </div>
+
+</section>
 
     <!-- SELECTED WORK -->
     <section class="work-section section-pad" id="work">
