@@ -1,17 +1,22 @@
-
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Victoria Sirito — marketing, content creation, and visual storytelling portfolio." />
+
   <title>Victoria Sirito | Creative Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
+
 <style>
+
+/* HERO SECTION */
 
 .hero-top {
   display: grid;
@@ -60,7 +65,112 @@
   margin-top: 24px;
 }
 
+/* SELECTED WORK COVERS */
+
+.work-section .project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.work-section .project-card {
+  display: block;
+  grid-column: auto;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  text-decoration: none;
+  color: inherit;
+}
+
+.work-section .project-cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.project-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.45s ease;
+}
+
+.project-card:hover .project-cover img {
+  transform: scale(1.045);
+}
+
+.project-cover.social-cover img {
+  object-position: center 45%;
+}
+
+.project-cover.photography-cover img {
+  object-position: center;
+}
+
+.project-cover.case-cover img {
+  object-position: center;
+}
+
+.cover-arrow {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(38, 35, 33, 0.75);
+  color: #ffffff;
+  padding: 9px 13px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 30px;
+  transition: background 0.25s ease;
+}
+
+.project-card:hover .cover-arrow {
+  background: #B67B5A;
+}
+
+.work-section .project-meta {
+  padding-top: 20px;
+}
+
+.work-section .project-meta h3 {
+  font-size: clamp(19px, 2vw, 26px);
+  margin: 0 0 7px;
+}
+
+.work-section .project-meta span {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .work-section .project-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .work-section .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 20px;
+  }
+}
+
 @media (max-width: 700px) {
+
   .hero-top {
     grid-template-columns: 1fr;
   }
@@ -77,179 +187,280 @@
   .hero-description {
     margin: 25px 0;
   }
+
 }
 
-</style></head>
+@media (max-width: 520px) {
+
+  .work-section .project-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .project-cover img {
+    transition: none;
+  }
+
+  .project-card:hover .project-cover img {
+    transform: none;
+  }
+
+}
+
+</style>
+</head>
+
 <body>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- NAVIGATION -->
+
   <header class="site-header">
+
     <a class="wordmark" href="index.html" aria-label="Victoria Sirito home">
       VS<span class="dot">.</span>
     </a>
 
-    <button class="menu-toggle" aria-expanded="false"
-      aria-controls="site-nav" aria-label="Open navigation">
+    <button class="menu-toggle"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="Open navigation">
+
       Menu <span aria-hidden="true">☰</span>
+
     </button>
 
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+
       <a href="index.html">Home</a>
       <a href="social-media.html">Social Media</a>
       <a href="photography.html">Photography</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="about.html">About</a>
       <a href="resume.html">Résumé</a>
-      <a class="nav-pill" href="contact.html" aria-label="Contact — Let's connect">Let's connect ↗</a>
+
+      <a class="nav-pill"
+         href="contact.html"
+         aria-label="Contact — Let's connect">
+
+        Let's connect ↗
+
+      </a>
+
     </nav>
+
   </header>
 
   <main id="main">
 
     <!-- HERO -->
 
-<!-- HERO -->
-<section class="hero" id="top">
+    <section class="hero" id="top">
 
-  <div class="hero-top">
+      <div class="hero-top">
 
-    <div class="hero-title">
-      <div class="hero-kicker">
-        <span class="asterisk">✳</span>
-        MARKETING · CONTENT · STORYTELLING
+        <div class="hero-title">
+
+          <div class="hero-kicker">
+
+            <span class="asterisk">✳</span>
+
+            MARKETING · CONTENT · STORYTELLING
+
+          </div>
+
+          <h1>Hello, <em>I'm Victoria.</em></h1>
+
+        </div>
+
+        <div class="about-photo hero-photo">
+
+          <img src="headshot.png"
+               alt="Victoria Sirito professional headshot">
+
+        </div>
+
       </div>
 
-      <h1>Hello, <em>I'm Victoria.</em></h1>
-    </div>
+      <div class="hero-description">
 
-    <div class="about-photo hero-photo">
-      <img src="headshot.png"
-           alt="Victoria Sirito professional headshot">
-    </div>
+        <p>
+          I'm a marketing student at Fordham University's
+          Gabelli School of Business, passionate about
+          combining creative storytelling, visual design
+          and marketing strategy to build meaningful
+          connections between brands and their audiences.
+        </p>
 
-  </div>
+        <div class="resume-buttons home-actions">
 
-  <div class="hero-description">
+          <a class="resume-btn primary" href="contact.html">
+            Contact me ↗
+          </a>
 
-    <p>I'm a marketing student at Fordham University's Gabelli School of Business, passionate about combining creative storytelling, visual design and marketing strategy to build meaningful connections between brands and their audiences.</p>
+          <a class="resume-btn secondary" href="about.html">
+            Learn more →
+          </a>
 
-    <div class="resume-buttons home-actions">
-      <a class="resume-btn primary" href="contact.html">
-        Contact me ↗
-      </a>
+        </div>
 
-      <a class="resume-btn secondary" href="about.html">
-        Learn more →
-      </a>
-    </div>
+      </div>
 
-  </div>
-
-</section>
+    </section>
 
     <!-- SELECTED WORK -->
+
     <section class="work-section section-pad" id="work">
+
       <div class="section-heading">
+
         <div>
+
           <span class="eyebrow">01 / SELECTED WORK</span>
+
           <h2>Things I've <em>created.</em></h2>
+
         </div>
+
         <p>
           A little bit of strategy, a little bit of
           storytelling, and a lot of curiosity.
         </p>
+
       </div>
 
       <div class="project-grid">
 
-        <a class="project-card project-large" href="case-studies.html">
-          <div class="project-art art-one">
-            <span class="art-sticker">THE BIG IDEA</span>
-            <span class="art-display">Make<br/><i>it</i> matter.</span>
-            <span class="art-corner">01 ↗</span>
+        <!-- CASE STUDIES -->
+
+        <a class="project-card" href="case-studies.html">
+
+          <div class="project-cover case-cover">
+
+            <img src="case-studies-cover.jpg"
+                 alt="Shake Shack For Arts Shake subway advertising campaign mockup"
+                 loading="lazy">
+
+            <span class="cover-arrow">01 ↗</span>
+
           </div>
+
           <div class="project-meta">
+
             <h3>Case Studies</h3>
+
             <span>Strategy / Campaigns</span>
+
           </div>
+
         </a>
 
-        <a class="project-card project-small" href="social-media.html">
-          <div class="project-art art-three">
-            <div class="phone-shape">
-              <span>your story<br/>starts here.</span>
-              <div class="phone-circle">✳</div>
-            </div>
-            <span class="art-corner">02 ↗</span>
+        <!-- SOCIAL MEDIA -->
+
+        <a class="project-card" href="social-media.html">
+
+          <div class="project-cover social-cover">
+
+            <img src="social-media-cover.jpg"
+                 alt="Fordham Alumni Ramses Through the Years Instagram post displayed on a phone"
+                 loading="lazy">
+
+            <span class="cover-arrow">02 ↗</span>
+
           </div>
+
           <div class="project-meta">
-            <h3>Social Media & Content</h3>
+
+            <h3>Social Media &amp; Content</h3>
+
             <span>Content / Creative Direction</span>
+
           </div>
+
         </a>
 
-        <a class="project-card project-large" href="photography.html">
-          <div class="project-art art-four">
-            <div class="photo-frame">
-              <span>LOOK<br/>CLOSER.</span>
-            </div>
-            <span class="art-corner">03 ↗</span>
+        <!-- PHOTOGRAPHY -->
+
+        <a class="project-card" href="photography.html">
+
+          <div class="project-cover photography-cover">
+
+            <img src="photography-cover.jpg"
+                 alt="New York street photography displayed on a Nikon camera"
+                 loading="lazy">
+
+            <span class="cover-arrow">03 ↗</span>
+
           </div>
+
           <div class="project-meta">
+
             <h3>Photography</h3>
+
             <span>Photography / Storytelling</span>
+
           </div>
+
         </a>
 
       </div>
+
     </section>
 
     <!-- RESUME -->
+
     <section class="resume-section section-pad" id="resume">
+
       <span class="eyebrow">02 / MY EXPERIENCE</span>
+
       <h2>My <em>résumé.</em></h2>
+
       <p>
         Explore my experience in marketing, social media,
         content creation, and brand strategy.
       </p>
 
       <div class="resume-buttons">
+
         <a class="resume-btn primary"
            href="Resume%20-%20Victoria%20Sirito.docx%20%281%29.pdf"
            target="_blank"
            rel="noopener noreferrer">
+
           View Résumé ↗
+
         </a>
 
         <a class="resume-btn secondary"
            href="Resume%20-%20Victoria%20Sirito.docx%20%281%29.pdf"
            download>
+
           Download PDF ↓
+
         </a>
+
       </div>
+
     </section>
-
-    <!-- CASE STUDIES -->
-    
-
-    <!-- ABOUT -->
-    
-
-    <!-- SKILLS -->
-    
-
-    <!-- RESUME -->
-    
-
-    <!-- CONTACT -->
-    
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer class="site-footer">
+
     <span>© <span id="year">2026</span> Victoria Sirito</span>
+
     <span>Made with intention ✳</span>
+
     <a href="#top">Back to top ↑</a>
+
   </footer>
+
 </body>
 </html>
