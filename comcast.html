@@ -2,13 +2,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Comcast | Victoria Sirito</title>
+
 <link rel="stylesheet" href="styles.css">
+
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
+<script src="script.js" defer></script>
+
 <style>
+
 body {
   background: #F7F2E9;
   color: #262321;
@@ -154,7 +161,36 @@ body {
   background: #B67B5A;
 }
 
+/* VIDEO PLAYER */
+
+.campaign-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 8px;
+  margin: 25px 0 15px;
+  object-fit: contain;
+}
+
+.video-fallback {
+  display: inline-block;
+  color: #B67B5A;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 12px 0;
+  text-decoration: none;
+}
+
+.video-fallback:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+
 @media (max-width: 700px) {
+
   .project-details,
   .solution-grid {
     grid-template-columns: 1fr;
@@ -163,40 +199,78 @@ body {
   .project-page {
     padding: 35px 20px;
   }
+
+  .project-section h2 {
+    font-size: 30px;
+  }
+
 }
+
 </style>
+
 </head>
 
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- NAVIGATION -->
+
 <header class="site-header">
-  <a href="index.html" class="wordmark">VS.</a>
-  <nav class="site-nav">
-    <a href="index.html#work">Work</a>
-    <a href="index.html#case-studies">Case Studies</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#contact">Contact</a>
+
+  <a class="wordmark" href="index.html" aria-label="Victoria Sirito home">
+    VS<span class="dot">.</span>
+  </a>
+
+  <button class="menu-toggle"
+    aria-expanded="false"
+    aria-controls="site-nav"
+    aria-label="Open navigation">
+
+    Menu <span aria-hidden="true">☰</span>
+
+  </button>
+
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+
+    <a href="index.html">Home</a>
+    <a href="social-media.html">Social Media</a>
+    <a href="photography.html">Photography</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Résumé</a>
+
+    <a class="nav-pill" href="contact.html">
+      Let's connect ↗
+    </a>
+
   </nav>
+
 </header>
 
-<main class="project-page">
+<main class="project-page" id="main">
 
-<a href="index.html#case-studies" class="project-back">
+<a href="case-studies.html" class="project-back">
   ← Back to Case Studies
 </a>
+
+<!-- PROJECT HERO -->
 
 <section class="project-hero">
 
   <span class="project-label">
-    02 / Business Consulting & Marketing Strategy
+    02 / Business Consulting &amp; Marketing Strategy
   </span>
 
-  <h1>Comcast.<br>
+  <h1>
+    Comcast.<br>
     <em>The Magnolia Bundle.</em>
   </h1>
 
   <p class="project-intro">
-    Reimagining Comcast's relationship with the next generation of consumers through a proposed bundle combining streaming, internet connectivity, and loyalty rewards.
+    Reimagining Comcast's relationship with the next generation
+    of consumers through a proposed bundle combining streaming,
+    internet connectivity, and loyalty rewards.
   </p>
 
   <img src="comcast-cover.jpg"
@@ -224,81 +298,124 @@ body {
 
 </section>
 
+<!-- BUSINESS CHALLENGE -->
+
 <section class="project-section">
 
-  <span class="project-label">01 / The Business Challenge</span>
+  <span class="project-label">
+    01 / The Business Challenge
+  </span>
 
   <h2>Adapting to a changing entertainment landscape.</h2>
 
   <p>
-    As traditional cable subscriptions declined and consumers increasingly shifted toward streaming services, our team explored how Comcast could adapt its offerings to remain relevant in an evolving entertainment market.
+    As traditional cable subscriptions declined and consumers
+    increasingly shifted toward streaming services, our team
+    explored how Comcast could adapt its offerings to remain
+    relevant in an evolving entertainment market.
   </p>
 
   <p>
-    The challenge was to develop a solution that addressed changing consumer preferences for affordability, flexibility, accessibility, and fewer contractual restrictions.
+    The challenge was to develop a solution that addressed
+    changing consumer preferences for affordability, flexibility,
+    accessibility, and fewer contractual restrictions.
   </p>
 
 </section>
 
+<!-- TARGET AUDIENCE -->
+
 <section class="project-section">
 
-  <span class="project-label">02 / Target Audience</span>
+  <span class="project-label">
+    02 / Target Audience
+  </span>
 
   <h2>Connecting with the next generation.</h2>
 
   <p>
-    Our proposed marketing strategy focused on consumers aged 18–25, particularly college students and young professionals navigating important lifestyle transitions.
+    Our proposed marketing strategy focused on consumers aged
+    18–25, particularly college students and young professionals
+    navigating important lifestyle transitions.
   </p>
 
   <p>
-    We identified an opportunity to position Comcast as a trusted provider by offering entertainment and connectivity solutions that could evolve alongside younger consumers' needs.
+    We identified an opportunity to position Comcast as a trusted
+    provider by offering entertainment and connectivity solutions
+    that could evolve alongside younger consumers' needs.
   </p>
 
 </section>
 
+<!-- PROPOSED SOLUTION -->
+
 <section class="project-section">
 
-  <span class="project-label">03 / The Proposed Solution</span>
+  <span class="project-label">
+    03 / The Proposed Solution
+  </span>
 
   <h2>The Magnolia Bundle.</h2>
 
   <p>
-    Our team developed a three-part bundle designed to combine Comcast's existing entertainment and connectivity offerings with a loyalty program that encouraged long-term customer relationships.
+    Our team developed a three-part bundle designed to combine
+    Comcast's existing entertainment and connectivity offerings
+    with a loyalty program that encouraged long-term customer
+    relationships.
   </p>
 
   <div class="solution-grid">
 
     <div class="solution-card">
+
       <span class="project-label">Part 01</span>
+
       <h3>Streaming</h3>
+
       <p>
-        A revamped Peacock student streaming service designed to appeal to younger audiences.
+        A revamped Peacock student streaming service designed
+        to appeal to younger audiences.
       </p>
+
     </div>
 
     <div class="solution-card">
+
       <span class="project-label">Part 02</span>
+
       <h3>Internet</h3>
+
       <p>
-        More accessible internet coverage, with a proposed service offering extending up to seven years.
+        More accessible internet coverage, with a proposed
+        service offering extending up to seven years.
       </p>
+
     </div>
 
     <div class="solution-card">
+
       <span class="project-label">Part 03</span>
+
       <h3>Loyalty</h3>
+
       <p>
-        Rewards including exclusive Peacock access, sports experiences, and Universal Orlando passes.
+        Rewards including exclusive Peacock access, sports
+        experiences, and Universal Orlando passes.
       </p>
+
     </div>
 
   </div>
 
 </section>
 
+<!-- MY ROLE -->
+
 <section class="project-section">
 
-  <span class="project-label">04 / My Role</span>
+  <span class="project-label">
+    04 / My Role
+  </span>
 
   <h2>Bringing the solution to its audience.</h2>
 
@@ -309,29 +426,42 @@ body {
     <h3>From business solution to consumer connection.</h3>
 
     <p>
-      As the team member assigned to Marketing Strategy within Ascend Syndicate, my area of focus centered on how the Magnolia Bundle could be introduced and communicated to younger consumers.
+      As the team member assigned to Marketing Strategy within
+      Ascend Syndicate, my area of focus centered on how the
+      Magnolia Bundle could be introduced and communicated
+      to younger consumers.
     </p>
 
     <p>
-      Our marketing proposal focused on two primary channels: college partnerships and social media campaigns.
+      Our marketing proposal focused on two primary channels:
+      college partnerships and social media campaigns.
     </p>
 
   </div>
 
 </section>
 
+<!-- COLLEGE PARTNERSHIPS -->
+
 <section class="project-section">
 
-  <span class="project-label">05 / College Partnerships</span>
+  <span class="project-label">
+    05 / College Partnerships
+  </span>
 
   <h2>Meeting students where they are.</h2>
 
   <p>
-    Our strategy proposed establishing partnerships with universities to introduce the Magnolia Bundle during key moments in the student experience, including orientation weeks, career fairs, and parents' weekends.
+    Our strategy proposed establishing partnerships with
+    universities to introduce the Magnolia Bundle during key
+    moments in the student experience, including orientation
+    weeks, career fairs, and parents' weekends.
   </p>
 
   <p>
-    These campus activations were designed to increase awareness and position Comcast as a trusted connectivity and entertainment provider during the transition into college and professional life.
+    These campus activations were designed to increase awareness
+    and position Comcast as a trusted connectivity and entertainment
+    provider during the transition into college and professional life.
   </p>
 
   <img src="comcast-campus.jpg"
@@ -345,26 +475,39 @@ body {
 
 </section>
 
+<!-- SOCIAL MEDIA STRATEGY -->
+
 <section class="project-section">
 
-  <span class="project-label">06 / Social Media Strategy</span>
+  <span class="project-label">
+    06 / Social Media Strategy
+  </span>
 
   <h2>Making connectivity culturally relevant.</h2>
 
   <p>
-    Our proposed digital strategy focused on Instagram, TikTok, and YouTube to connect with consumers aged 18–25 through lifestyle-oriented content and influencer partnerships.
+    Our proposed digital strategy focused on Instagram, TikTok,
+    and YouTube to connect with consumers aged 18–25 through
+    lifestyle-oriented content and influencer partnerships.
   </p>
 
   <p>
-    Influencers would demonstrate how the Magnolia Bundle could fit naturally into the everyday lives of students and young professionals.
+    Influencers would demonstrate how the Magnolia Bundle could
+    fit naturally into the everyday lives of students and young
+    professionals.
   </p>
 
   <div class="role-highlight">
+
     <h3>#MagnoliaOnCampus</h3>
+
     <h3>#DigitalFreedom</h3>
+
     <p>
-      Proposed campaign hashtags connecting the bundle with student life, flexibility, and digital entertainment.
+      Proposed campaign hashtags connecting the bundle with
+      student life, flexibility, and digital entertainment.
     </p>
+
   </div>
 
   <img src="comcast-social.jpg"
@@ -378,90 +521,143 @@ body {
 
 </section>
 
+<!-- BRAND EXPERIENCE AND VIDEO -->
+
 <section class="project-section">
 
-  <span class="project-label">07 / Brand Experience</span>
+  <span class="project-label">
+    07 / Brand Experience
+  </span>
 
   <h2>Beyond traditional subscriptions.</h2>
 
   <p>
-    By connecting streaming services with live entertainment, sports, and Universal experiences, the Magnolia Bundle aimed to offer value beyond a traditional internet or television subscription.
+    By connecting streaming services with live entertainment,
+    sports, and Universal experiences, the Magnolia Bundle
+    aimed to offer value beyond a traditional internet or
+    television subscription.
   </p>
 
   <p>
-    The proposed loyalty program was designed to strengthen customer relationships by rewarding continued engagement with the Comcast entertainment ecosystem.
+    The proposed loyalty program was designed to strengthen
+    customer relationships by rewarding continued engagement
+    with the Comcast entertainment ecosystem.
   </p>
 
+  <video
+    class="campaign-video"
+    controls
+    playsinline
+    preload="metadata"
+    poster="comcast-experience.jpg">
 
-<video class="campaign-image"
-       controls
-       playsinline
-       preload="metadata"
-       poster="comcast-experience.jpg">
-<source src="https://raw.githubusercontent.com/sirvecka/Portfolio/main/Comcast%20ad%20idea%20%281%29.mp4" type="video/mp4">
-  Your browser does not support video playback.
-</video>
+    <source src="comcast-ad.mp4" type="video/mp4">
 
+    Your browser does not support video playback.
+
+  </video>
 
   <div class="image-caption">
-    Original proposed entertainment and lifestyle experience concepts.
+    Original proposed entertainment and lifestyle experience
+    concepts.
   </div>
 
-</section>
-
-<section class="project-section">
-
-  <span class="project-label">08 / Implementation</span>
-
-  <h2>Building a strategic roadmap.</h2>
-
-  <p>
-    Our team developed a proposed implementation timeline and budget covering preparation, soft launch, full launch, evaluation, expansion, and projected breakeven.
-  </p>
-
-  <p>
-    The implementation plan connected our marketing recommendations with the broader business strategy, financial considerations, and operational requirements of the proposed bundle.
-  </p>
-
-</section>
-
-<section class="project-section">
-
-  <span class="project-label">09 / Project Experience</span>
-
-  <h2>Where marketing meets business strategy.</h2>
-
-  <p>
-    Through Fordham University's semester-long Consulting Cup, I collaborated with a five-person consulting team to analyze a real-world business challenge and develop a comprehensive strategic recommendation.
-  </p>
-
-  <p>
-    With an assigned focus on marketing strategy, this experience allowed me to connect consumer behavior, audience targeting, brand positioning, and digital marketing with broader business objectives.
-  </p>
-
-  <p>
-    The Magnolia Bundle was developed as an academic consulting proposal. All creative materials and strategic recommendations represent collaborative group work rather than an implemented Comcast campaign.
-  </p>
-
-  <a href="comcast-presentation.pdf"
+  <a href="https://drive.google.com/file/d/1sF99vRd2RKfhutFsRN5e2ugB8_3ofjBZ/view?usp=sharing"
      target="_blank"
-     rel="noopener"
-     class="project-button">
-    View Full Consulting Presentation ↗
+     rel="noopener noreferrer"
+     class="video-fallback">
+
+    Having trouble playing the video? Watch on Google Drive ↗
+
   </a>
 
 </section>
 
-<a href="index.html#case-studies" class="project-back">
+<!-- IMPLEMENTATION -->
+
+<section class="project-section">
+
+  <span class="project-label">
+    08 / Implementation
+  </span>
+
+  <h2>Building a strategic roadmap.</h2>
+
+  <p>
+    Our team developed a proposed implementation timeline
+    and budget covering preparation, soft launch, full launch,
+    evaluation, expansion, and projected breakeven.
+  </p>
+
+  <p>
+    The implementation plan connected our marketing
+    recommendations with the broader business strategy,
+    financial considerations, and operational requirements
+    of the proposed bundle.
+  </p>
+
+</section>
+
+<!-- PROJECT EXPERIENCE -->
+
+<section class="project-section">
+
+  <span class="project-label">
+    09 / Project Experience
+  </span>
+
+  <h2>Where marketing meets business strategy.</h2>
+
+  <p>
+    Through Fordham University's semester-long Consulting Cup,
+    I collaborated with a five-person consulting team to analyze
+    a real-world business challenge and develop a comprehensive
+    strategic recommendation.
+  </p>
+
+  <p>
+    With an assigned focus on marketing strategy, this experience
+    allowed me to connect consumer behavior, audience targeting,
+    brand positioning, and digital marketing with broader
+    business objectives.
+  </p>
+
+  <p>
+    The Magnolia Bundle was developed as an academic consulting
+    proposal. All creative materials and strategic recommendations
+    represent collaborative group work rather than an implemented
+    Comcast campaign.
+  </p>
+
+  <a href="comcast-presentation.pdf"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="project-button">
+
+    View Full Consulting Presentation ↗
+
+  </a>
+
+</section>
+
+<a href="case-studies.html" class="project-back">
+
   ← Explore More Case Studies
+
 </a>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer class="site-footer">
-  <span>© 2026 Victoria Sirito</span>
+
+  <span>© <span id="year">2026</span> Victoria Sirito</span>
+
   <span>Made with intention ✳</span>
+
   <a href="index.html">Back to home ↑</a>
+
 </footer>
 
 </body>
