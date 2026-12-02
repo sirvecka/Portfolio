@@ -6,237 +6,410 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Victoria Sirito — marketing, content creation, and visual storytelling portfolio." />
   <title>Photography | Victoria Sirito</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
-<style>.photo-gallery h1{font-family:"Playfair Display",serif;font-size:clamp(3rem,7vw,6rem);line-height:1.1;margin:1rem 0 2rem}.photo-gallery h2{font-family:"Playfair Display",serif;font-size:clamp(1.6rem,3vw,2.5rem);margin:0 0 1rem}.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:2rem}.photo-grid a{display:block;overflow:hidden;background:#e6d9c8}.photo-grid img{display:block;width:100%;height:100%;aspect-ratio:4/5;object-fit:contain;transition:transform .25s}.photo-grid a:hover img{transform:scale(1.025)}@media(max-width:800px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.photo-grid{grid-template-columns:1fr}}</style></head>
+
+  <style>
+
+    .photo-gallery h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(3rem, 7vw, 6rem);
+      line-height: 1.1;
+      margin: 1rem 0 2rem;
+    }
+
+    .photo-gallery h2 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.6rem, 3vw, 2.5rem);
+      margin: 0 0 1rem;
+    }
+
+    .photo-gallery p {
+      line-height: 1.7;
+    }
+
+    /* Masonry photography layout */
+
+    .photo-grid {
+      display: block;
+      column-count: 3;
+      column-gap: 18px;
+      margin-top: 2rem;
+    }
+
+    .photo-grid a {
+      display: block;
+      break-inside: avoid;
+      -webkit-column-break-inside: avoid;
+      width: 100%;
+      height: auto;
+      margin: 0 0 18px;
+      padding: 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: hidden;
+    }
+
+    .photo-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      aspect-ratio: auto;
+      object-fit: contain;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+      margin: 0;
+      background: transparent;
+      transition: transform .25s ease;
+    }
+
+    .photo-grid a:hover img {
+      transform: scale(1.025);
+    }
+
+    .gallery-divider {
+      margin-top: 80px;
+      padding-top: 50px;
+      border-top: 1px solid #d6c9b8;
+    }
+
+    .project-link {
+      color: #B67B5A;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Tablet layout */
+
+    @media (max-width: 800px) {
+
+      .photo-grid {
+        column-count: 2;
+        column-gap: 12px;
+      }
+
+      .photo-grid a {
+        margin-bottom: 12px;
+      }
+
+      .gallery-divider {
+        margin-top: 50px;
+        padding-top: 35px;
+      }
+
+    }
+
+    /* Mobile layout */
+
+    @media (max-width: 480px) {
+
+      .photo-grid {
+        column-count: 1;
+      }
+
+      .photo-grid a {
+        margin-bottom: 12px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
 <body>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
+
     <a class="wordmark" href="index.html" aria-label="Victoria Sirito home">
       VS<span class="dot">.</span>
     </a>
 
-    <button class="menu-toggle" aria-expanded="false"
-      aria-controls="site-nav" aria-label="Open navigation">
+    <button class="menu-toggle"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label="Open navigation">
       Menu <span aria-hidden="true">☰</span>
     </button>
 
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+
       <a href="index.html">Home</a>
       <a href="social-media.html">Social Media</a>
       <a href="photography.html">Photography</a>
       <a href="case-studies.html">Case Studies</a>
       <a href="about.html">About</a>
       <a href="resume.html">Résumé</a>
-      <a class="nav-pill" href="contact.html" aria-label="Contact — Let's connect">Let's connect ↗</a>
+
+      <a class="nav-pill" href="contact.html" aria-label="Contact — Let's connect">
+        Let's connect ↗
+      </a>
+
     </nav>
+
   </header>
 
-  <main id="main"><section class="section-pad photo-gallery"><span class="eyebrow">PHOTOGRAPHY</span><h1>Look <em>closer.</em></h1><h2>Fordham University — Commencement 2026</h2><p>Selected event photography. Click any photograph to view it at full size.</p><div class="photo-grid"><a href="commencement-1.jpg" target="_blank" rel="noopener"><img src="commencement-1.jpg" alt="Fordham commencement photograph 1"></a><a href="commencement-2.jpg" target="_blank" rel="noopener"><img src="commencement-2.jpg" alt="Fordham commencement photograph 2"></a><a href="commencement-3.jpg" target="_blank" rel="noopener"><img src="commencement-3.jpg" alt="Fordham commencement photograph 3"></a><a href="commencement-4.jpg" target="_blank" rel="noopener"><img src="commencement-4.jpg" alt="Fordham commencement photograph 4"></a><a href="commencement-5.jpg" target="_blank" rel="noopener"><img src="commencement-5.jpg" alt="Fordham commencement photograph 5"></a><a href="commencement-6.jpg" target="_blank" rel="noopener"><img src="commencement-6.jpg" alt="Fordham commencement photograph 6"></a>
-</div>
+  <main id="main">
 
-<div style="margin-top: 80px; padding-top: 50px; border-top: 1px solid #d6c9b8;">
+    <!-- FORDHAM COMMENCEMENT -->
 
-  <span class="eyebrow">EVENT PHOTOGRAPHY</span>
+    <section class="section-pad photo-gallery">
 
-  <h2>National Hispanic Institute</h2>
+      <span class="eyebrow">PHOTOGRAPHY</span>
 
-  <p>
-    Capturing the energy, emotion, and defining moments of
-    leadership programs through event photography and visual
-    storytelling. Selected photographs created for regional,
-    statewide, and national digital platforms.
-  </p>
+      <h1>Look <em>closer.</em></h1>
 
-  <p style="margin-top: 15px;">
-    <a href="nhi.html" style="color: #B67B5A; font-weight: 600;">
-      Explore the full project ↗
-    </a>
-  </p>
+      <h2>Fordham University — Commencement 2026</h2>
 
-  <div class="photo-grid">
+      <p>
+        Selected event photography. Click any photograph to view it at full size.
+      </p>
 
-    <a href="nhi-01.jpg" target="_blank" rel="noopener">
-      <img src="nhi-01.jpg" alt="NHI event photograph 1" loading="lazy">
-    </a>
+      <div class="photo-grid">
 
-    <a href="nhi-02.jpg" target="_blank" rel="noopener">
-      <img src="nhi-02.jpg" alt="NHI event photograph 2" loading="lazy">
-    </a>
+        <a href="commencement-1.jpg" target="_blank" rel="noopener">
+          <img src="commencement-1.jpg" alt="Fordham commencement photograph 1">
+        </a>
 
-    <a href="nhi-03.jpg" target="_blank" rel="noopener">
-      <img src="nhi-03.jpg" alt="NHI event photograph 3" loading="lazy">
-    </a>
+        <a href="commencement-2.jpg" target="_blank" rel="noopener">
+          <img src="commencement-2.jpg" alt="Fordham commencement photograph 2">
+        </a>
 
-    <a href="nhi-04.jpg" target="_blank" rel="noopener">
-      <img src="nhi-04.jpg" alt="NHI event photograph 4" loading="lazy">
-    </a>
+        <a href="commencement-3.jpg" target="_blank" rel="noopener">
+          <img src="commencement-3.jpg" alt="Fordham commencement photograph 3">
+        </a>
 
-    <a href="nhi-05.jpg" target="_blank" rel="noopener">
-      <img src="nhi-05.jpg" alt="NHI event photograph 5" loading="lazy">
-    </a>
+        <a href="commencement-4.jpg" target="_blank" rel="noopener">
+          <img src="commencement-4.jpg" alt="Fordham commencement photograph 4">
+        </a>
 
-    <a href="nhi-06.jpg" target="_blank" rel="noopener">
-      <img src="nhi-06.jpg" alt="NHI event photograph 6" loading="lazy">
-    </a>
+        <a href="commencement-5.jpg" target="_blank" rel="noopener">
+          <img src="commencement-5.jpg" alt="Fordham commencement photograph 5">
+        </a>
 
-    <a href="nhi-07.jpg" target="_blank" rel="noopener">
-      <img src="nhi-07.jpg" alt="NHI event photograph 7" loading="lazy">
-    </a>
+        <a href="commencement-6.jpg" target="_blank" rel="noopener">
+          <img src="commencement-6.jpg" alt="Fordham commencement photograph 6">
+        </a>
 
-    <a href="nhi-08.jpg" target="_blank" rel="noopener">
-      <img src="nhi-08.jpg" alt="NHI event photograph 8" loading="lazy">
-    </a>
+      </div>
 
-    <a href="nhi-09.jpg" target="_blank" rel="noopener">
-      <img src="nhi-09.jpg" alt="NHI event photograph 9" loading="lazy">
-    </a>
 
-    <a href="nhi-10.jpg" target="_blank" rel="noopener">
-      <img src="nhi-10.jpg" alt="NHI event photograph 10" loading="lazy">
-    </a>
+      <!-- NATIONAL HISPANIC INSTITUTE -->
 
-    <a href="nhi-11.jpg" target="_blank" rel="noopener">
-      <img src="nhi-11.jpg" alt="NHI event photograph 11" loading="lazy">
-    </a>
+      <div class="gallery-divider">
 
-    <a href="nhi-12.jpg" target="_blank" rel="noopener">
-      <img src="nhi-12.jpg" alt="NHI event photograph 12" loading="lazy">
-    </a>
+        <span class="eyebrow">EVENT PHOTOGRAPHY</span>
 
-    <a href="nhi-13.jpg" target="_blank" rel="noopener">
-      <img src="nhi-13.jpg" alt="NHI event photograph 13" loading="lazy">
-    </a>
+        <h2>National Hispanic Institute</h2>
 
-    <a href="nhi-14.jpg" target="_blank" rel="noopener">
-      <img src="nhi-14.jpg" alt="NHI event photograph 14" loading="lazy">
-    </a>
+        <p>
+          Capturing the energy, emotion, and defining moments of
+          leadership programs through event photography and visual
+          storytelling. Selected photographs created for regional,
+          statewide, and national digital platforms.
+        </p>
 
-    <a href="nhi-15.jpg" target="_blank" rel="noopener">
-      <img src="nhi-15.jpg" alt="NHI event photograph 15" loading="lazy">
-    </a>
+        <p style="margin-top: 15px;">
+          <a href="nhi.html" class="project-link">
+            Explore the full project ↗
+          </a>
+        </p>
 
-    <a href="nhi-16.jpg" target="_blank" rel="noopener">
-      <img src="nhi-16.jpg" alt="NHI event photograph 16" loading="lazy">
-    </a>
+        <div class="photo-grid">
 
-    <a href="nhi-17.jpg" target="_blank" rel="noopener">
-      <img src="nhi-17.jpg" alt="NHI event photograph 17" loading="lazy">
-    </a>
+          <a href="nhi-01.jpg" target="_blank" rel="noopener">
+            <img src="nhi-01.jpg" alt="NHI event photograph 1" loading="lazy">
+          </a>
 
-  </div>
-</div>
-</section>
-    
-<section class="section-pad photo-gallery">
+          <a href="nhi-02.jpg" target="_blank" rel="noopener">
+            <img src="nhi-02.jpg" alt="NHI event photograph 2" loading="lazy">
+          </a>
 
-  <span class="eyebrow">PERSONAL CREATIVE WORK</span>
+          <a href="nhi-03.jpg" target="_blank" rel="noopener">
+            <img src="nhi-03.jpg" alt="NHI event photograph 3" loading="lazy">
+          </a>
 
-  <h2>Lifestyle &amp; Street Photography</h2>
+          <a href="nhi-04.jpg" target="_blank" rel="noopener">
+            <img src="nhi-04.jpg" alt="NHI event photograph 4" loading="lazy">
+          </a>
 
-  <p>A personal exploration of everyday life, architecture, culture, and human connection through photography. Finding stories in ordinary moments through composition, perspective, light, and detail.</p>
+          <a href="nhi-05.jpg" target="_blank" rel="noopener">
+            <img src="nhi-05.jpg" alt="NHI event photograph 5" loading="lazy">
+          </a>
 
-  <div class="photo-grid lifestyle-grid">
+          <a href="nhi-06.jpg" target="_blank" rel="noopener">
+            <img src="nhi-06.jpg" alt="NHI event photograph 6" loading="lazy">
+          </a>
 
-    <a href="lifestyle-01.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-01.jpg" alt="Lifestyle photograph 1" loading="lazy">
-    </a>
+          <a href="nhi-07.jpg" target="_blank" rel="noopener">
+            <img src="nhi-07.jpg" alt="NHI event photograph 7" loading="lazy">
+          </a>
 
-    <a href="lifestyle-02.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-02.jpg" alt="Lifestyle photograph 2" loading="lazy">
-    </a>
+          <a href="nhi-08.jpg" target="_blank" rel="noopener">
+            <img src="nhi-08.jpg" alt="NHI event photograph 8" loading="lazy">
+          </a>
 
-    <a href="lifestyle-03.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-03.jpg" alt="Lifestyle photograph 3" loading="lazy">
-    </a>
+          <a href="nhi-09.jpg" target="_blank" rel="noopener">
+            <img src="nhi-09.jpg" alt="NHI event photograph 9" loading="lazy">
+          </a>
 
-    <a href="lifestyle-04.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-04.jpg" alt="Lifestyle photograph 4" loading="lazy">
-    </a>
+          <a href="nhi-10.jpg" target="_blank" rel="noopener">
+            <img src="nhi-10.jpg" alt="NHI event photograph 10" loading="lazy">
+          </a>
 
-    <a href="lifestyle-05.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-05.jpg" alt="Black-and-white conceptual eye photograph" loading="lazy">
-    </a>
+          <a href="nhi-11.jpg" target="_blank" rel="noopener">
+            <img src="nhi-11.jpg" alt="NHI event photograph 11" loading="lazy">
+          </a>
 
-    <a href="lifestyle-07.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-07.jpg" alt="Lifestyle photograph 7" loading="lazy">
-    </a>
+          <a href="nhi-12.jpg" target="_blank" rel="noopener">
+            <img src="nhi-12.jpg" alt="NHI event photograph 12" loading="lazy">
+          </a>
 
-    <a href="lifestyle-08.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-08.jpg" alt="Lifestyle photograph 8" loading="lazy">
-    </a>
+          <a href="nhi-13.jpg" target="_blank" rel="noopener">
+            <img src="nhi-13.jpg" alt="NHI event photograph 13" loading="lazy">
+          </a>
 
-    <a href="lifestyle-09.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-09.jpg" alt="Lifestyle photograph 9" loading="lazy">
-    </a>
+          <a href="nhi-14.jpg" target="_blank" rel="noopener">
+            <img src="nhi-14.jpg" alt="NHI event photograph 14" loading="lazy">
+          </a>
 
-    <a href="lifestyle-10.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-10.jpg" alt="Lifestyle photograph 10" loading="lazy">
-    </a>
+          <a href="nhi-15.jpg" target="_blank" rel="noopener">
+            <img src="nhi-15.jpg" alt="NHI event photograph 15" loading="lazy">
+          </a>
 
-    <a href="lifestyle-11.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-11.jpg" alt="Lifestyle photograph 11" loading="lazy">
-    </a>
+          <a href="nhi-16.jpg" target="_blank" rel="noopener">
+            <img src="nhi-16.jpg" alt="NHI event photograph 16" loading="lazy">
+          </a>
 
-    <a href="lifestyle-12.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-12.jpg" alt="Lifestyle photograph 12" loading="lazy">
-    </a>
+          <a href="nhi-17.jpg" target="_blank" rel="noopener">
+            <img src="nhi-17.jpg" alt="NHI event photograph 17" loading="lazy">
+          </a>
 
-    <a href="lifestyle-13.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-13.jpg" alt="Lifestyle photograph 13" loading="lazy">
-    </a>
+        </div>
 
-    <a href="lifestyle-14.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-14.jpg" alt="Black-and-white subway turnstiles" loading="lazy">
-    </a>
+      </div>
 
-    <a href="lifestyle-15.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-15.jpg" alt="Black-and-white New York tote bags" loading="lazy">
-    </a>
+    </section>
 
-    <a href="lifestyle-16.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-16.jpg" alt="Black-and-white school bus" loading="lazy">
-    </a>
 
-    <a href="lifestyle-17.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-17.jpg" alt="New York apartment buildings and fire escape" loading="lazy">
-    </a>
+    <!-- LIFESTYLE AND STREET PHOTOGRAPHY -->
 
-    <a href="lifestyle-18.jpg" target="_blank" rel="noopener">
-      <img src="lifestyle-18.jpg" alt="Italian hillside town" loading="lazy">
-    </a>
+    <section class="section-pad photo-gallery">
 
-  </div>
+      <span class="eyebrow">PERSONAL CREATIVE WORK</span>
 
-</section>
+      <h2>Lifestyle &amp; Street Photography</h2>
 
-<style>
-.lifestyle-grid {
-  align-items: start;
-}
+      <p>
+        A personal exploration of everyday life, architecture,
+        culture, and human connection through photography.
+        Finding stories in ordinary moments through composition,
+        perspective, light, and detail.
+      </p>
 
-.lifestyle-grid a {
-  background: transparent;
-}
+      <div class="photo-grid">
 
-.lifestyle-grid img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-}
-</style>
+        <a href="lifestyle-01.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-01.jpg" alt="Lifestyle photograph 1" loading="lazy">
+        </a>
 
-</main>
+        <a href="lifestyle-02.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-02.jpg" alt="Lifestyle photograph 2" loading="lazy">
+        </a>
 
-<footer class="site-footer">
+        <a href="lifestyle-03.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-03.jpg" alt="Lifestyle photograph 3" loading="lazy">
+        </a>
+
+        <a href="lifestyle-04.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-04.jpg" alt="Lifestyle photograph 4" loading="lazy">
+        </a>
+
+        <a href="lifestyle-05.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-05.jpg" alt="Black-and-white conceptual eye photograph" loading="lazy">
+        </a>
+
+        <a href="lifestyle-07.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-07.jpg" alt="Lifestyle photograph 7" loading="lazy">
+        </a>
+
+        <a href="lifestyle-08.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-08.jpg" alt="Lifestyle photograph 8" loading="lazy">
+        </a>
+
+        <a href="lifestyle-09.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-09.jpg" alt="Lifestyle photograph 9" loading="lazy">
+        </a>
+
+        <a href="lifestyle-10.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-10.jpg" alt="Lifestyle photograph 10" loading="lazy">
+        </a>
+
+        <a href="lifestyle-11.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-11.jpg" alt="Lifestyle photograph 11" loading="lazy">
+        </a>
+
+        <a href="lifestyle-12.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-12.jpg" alt="Lifestyle photograph 12" loading="lazy">
+        </a>
+
+        <a href="lifestyle-13.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-13.jpg" alt="Lifestyle photograph 13" loading="lazy">
+        </a>
+
+        <a href="lifestyle-14.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-14.jpg" alt="Black-and-white subway turnstiles" loading="lazy">
+        </a>
+
+        <a href="lifestyle-15.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-15.jpg" alt="Black-and-white New York tote bags" loading="lazy">
+        </a>
+
+        <a href="lifestyle-16.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-16.jpg" alt="Black-and-white school bus" loading="lazy">
+        </a>
+
+        <a href="lifestyle-17.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-17.jpg" alt="New York apartment buildings and fire escape" loading="lazy">
+        </a>
+
+        <a href="lifestyle-18.jpg" target="_blank" rel="noopener">
+          <img src="lifestyle-18.jpg" alt="Italian hillside town" loading="lazy">
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
     <span>© <span id="year">2026</span> Victoria Sirito</span>
+
     <span>Made with intention ✳</span>
+
     <a href="index.html">Back to home ↑</a>
+
   </footer>
+
 </body>
 </html>
